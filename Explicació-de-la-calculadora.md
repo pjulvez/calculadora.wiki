@@ -1,3 +1,5 @@
+Aquesta wiki mostra una explicació de la meva aplicació. Són una calculadora normal i una cientifica,les pàgines contenen diferentes utilitats, com informació del navegador o mostrar la data actual. Per crear la pàgina he utilitzat un html,un css i un js per cada pàgina de la pàgina web(index.html,calculadora,calculadora cientifica).
+
 ![index](https://raw.githubusercontent.com/pjulvez/calculadora/a8a11ea1e5d4914e8c9eed677c4ad173dbc41438/index.html.png)
 
 - Aquest es el index de la meva calculadora, he editat la pàgina amb css i he afegit el codi amb javascript amb un fitxer a part. 
